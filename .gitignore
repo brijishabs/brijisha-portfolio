@@ -1,9 +1,24 @@
+# Dependencies
 node_modules/
+
+# Production build
 dist/
-.vite/
-.DS_Store
-npm-debug.log*
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
 .vscode/
 .idea/
-.env
-.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db

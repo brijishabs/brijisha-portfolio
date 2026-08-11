@@ -1,0 +1,7 @@
+/* App-level styles */
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}

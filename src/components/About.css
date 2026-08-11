@@ -1,0 +1,135 @@
+.about-section {
+  border-top: 1px solid var(--border);
+}
+
+.about-text {
+  max-width: 680px;
+  margin: 0 auto 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-text p {
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: var(--cyan);
+  font-weight: 500;
+}
+
+/* What I Do */
+.what-i-do {
+  margin-bottom: 48px;
+}
+
+.wid-header,
+.stats-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.wid-title {
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.wid-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+.wid-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wid-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 24px;
+}
+
+.wid-icon {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.wid-content {}
+
+.wid-title-text {
+  font-family: var(--font-accent);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.wid-desc {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* Stats */
+.stats-section {}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px 20px;
+  text-align: center;
+  border-color: var(--border-purple);
+  background: var(--purple-dim);
+}
+
+.stat-card:hover {
+  border-color: var(--purple);
+  box-shadow: 0 8px 32px var(--purple-glow);
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stat-label {
+  font-family: var(--font-accent);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+  .stats-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat-value { font-size: 2rem; }
+}
